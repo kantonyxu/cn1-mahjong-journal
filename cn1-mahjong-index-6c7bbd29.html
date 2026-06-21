@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>麻将胡了 · 一局接一局，节奏刚好</title>
+  <style>
+    /* 极简留白 · 窄版心 */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #fafaf9;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #1e1e1e;
+      line-height: 1.7;
+      padding: 2rem 1.25rem;
+    }
+
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 2rem 0 4rem;
+    }
+
+    /* 标题层级：干净、克制 */
+    h1 {
+      font-size: 2rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.2rem;
+      color: #111;
+    }
+
+    .subhead {
+      font-size: 1.05rem;
+      color: #6b6b6b;
+      border-left: 3px solid #d4d4d4;
+      padding-left: 1rem;
+      margin: 1.25rem 0 2.25rem;
+      font-weight: 380;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 430;
+      margin: 2.4rem 0 0.75rem;
+      color: #1a1a1a;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      font-size: 1rem;
+      color: #2c2c2c;
+    }
+
+    /* 引用提示 — 不抢眼，但有用 */
+    .note {
+      background: #f0efed;
+      padding: 1.2rem 1.5rem;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      color: #3b3b3b;
+      margin: 2rem 0;
+      border: 1px solid #e6e4e2;
+    }
+
+    .note strong {
+      font-weight: 500;
+      color: #1f1f1f;
+    }
+
+    .pull-quote {
+      font-style: normal;
+      color: #4f4f4f;
+      border-top: 1px solid #d2d0cd;
+      border-bottom: 1px solid #d2d0cd;
+      padding: 1.1rem 0;
+      margin: 2rem 0;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      font-weight: 380;
+    }
+
+    .pull-quote::before {
+      content: "⌜ ";
+      font-size: 1.2rem;
+      color: #b0aaa3;
+    }
+
+    .faq-mini {
+      background: transparent;
+      border: 1px solid #e3e1de;
+      border-radius: 14px;
+      padding: 1.5rem 1.6rem;
+      margin-top: 2.8rem;
+    }
+
+    .faq-mini dt {
+      font-weight: 460;
+      margin-top: 1.1rem;
+      font-size: 1.02rem;
+      color: #1c1c1c;
+    }
+
+    .faq-mini dt:first-child {
+      margin-top: 0;
+    }
+
+    .faq-mini dd {
+      margin: 0.3rem 0 0.2rem 0.1rem;
+      font-size: 0.94rem;
+      color: #4a4a4a;
+    }
+
+    a {
+      color: #1d5c6b;
+      text-decoration: none;
+      border-bottom: 1px solid #cbdbe0;
+      transition: border-color 0.15s;
+    }
+
+    a:hover {
+      border-bottom-color: #1d5c6b;
+    }
+
+    /* 访问句 — 收束有呼吸感 */
+    .visit-line {
+      margin: 3rem 0 1rem;
+      font-size: 1rem;
+      padding: 1.2rem 0 0;
+      border-top: 1px solid #eae7e3;
+      color: #3d3d3d;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #eeebe8;
+      margin: 2.2rem 0;
+    }
+
+    /* 响应式微调 */
+    @media (max-width: 480px) {
+      body { padding: 1.2rem 1rem; }
+      h1 { font-size: 1.6rem; }
+      .subhead { font-size: 0.95rem; }
+      .note { padding: 1rem 1.2rem; }
+      .faq-mini { padding: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <h1>麻将胡了 · 一局接一局</h1>
+  <div class="subhead">
+    站点用途速览 —— 不绕弯，不堆砌，从第一句开始。
+  </div>
+
+  <p>
+    打开一个陌生的网站，最直接的问题就是：<em>这到底是做什么的？</em><br>
+    对于 <a href="https://cn1--mahjong.com">麻将胡了</a> ，答案可以很简短：它围绕经典麻将对局体验，提供在线胡牌场景与规则辅助，让习惯线下摸牌的人也能在屏幕上找到熟悉的节奏。
+  </p>
+
+  <p>
+    没有冗长的注册引导，也没有复杂的新手任务。首页展示的即是你最关心的部分——牌面、番型、以及一局结束之后的结算逻辑。如果你曾花过不少时间琢磨“到底怎么算番”，或者想找一个地方快速重现典型的胡牌牌型，这里就是那个去处。
+  </p>
+
+  <div class="note">
+    <strong>一点提示：</strong> 网站不涉及任何真钱博弈或积分排行，它更接近于一个干净的牌型演示与规则查阅工具。对于刚刚接触麻将规则、或想验证某种组合是否为合法胡牌的玩家，这里的信息密度刚刚好。
+  </div>
+
+  <h2>从牌面到胡牌，中间只差一个动作</h2>
+  <p>
+    很多人第一次打开这类网站，其实就想确认一件事：“我手里这副牌，到底能不能胡？” 在 <a href="https://cn1--mahjong.com">麻将胡了</a> ，你不需要切换多个页面去寻找答案。页面结构围绕着“识别牌型 — 判定胡牌 — 展示番数”这条主线展开，每一步都直接对应一个核心需求。
+  </p>
+
+  <p>
+    如果只是偶尔玩一局，或者过年时才摸两把，你甚至不需要记住所有番种。网站内置了简洁的牌型对照，常用的平胡、对对胡、清一色等都做了清晰的归类。这种归类和常见的麻将学习资料不同，它更强调“目视即可确认”，而不是依赖长篇文字解释。
+  </p>
+
+  <div class="pull-quote">
+    牌型是否成立，一眼就能看出来——这是设计上最克制的体贴。
+  </div>
+
+  <h2>谁会用这个页面？三个常见场景</h2>
+  <p>
+    <strong>场景一：</strong> 刚学会基本规则，还不确定“一色三同顺”到底算不算番。打开网站对着手牌检查一遍，结果一目了然，不需要问人。<br>
+    <strong>场景二：</strong> 和几个朋友凑了一局，中途对番型算法有分歧。与其争论，不如直接对照网站上列出的规则来核对，省时省力。<br>
+    <strong>场景三：</strong> 单纯想练习快速判断胡牌的能力。网站提供了一些示例牌面，可以反复对比自己判断的结果，久了自然形成条件反射。
+  </p>
+
+  <p>
+    当然，这些场景远不能覆盖所有人的用法。有人只是路过看一眼界面风格，有人想对比不同地方的规则差异——不论哪一种，页面都没有强加操作路径，你可以自由跳转或退出。
+  </p>
+
+  <hr>
+
+  <h2>FAQ 摘要 · 三个常问</h2>
+  <dl class="faq-mini">
+    <dt>需要注册或登录吗？</dt>
+    <dd>不需要。打开网站后所有内容直接可见，没有会员墙或付费模块。</dd>
+
+    <dt>支持哪些地方的麻将规则？</dt>
+    <dd>以通用国标番型为基础，并覆盖了部分地方常见的变体。具体可参考站内规则说明页。</dd>
+
+    <dt>手机上看效果好吗？</dt>
+    <dd>页面做了适配，窄屏下布局依然清晰，牌型图示会按比例缩放。</dd>
+  </dl>
+
+  <div class="visit-line">
+    如果你正在找一个可以安静查阅胡牌规则的地方，不妨从 <a href="https://cn1--mahjong.com">麻将胡了</a> 开始。
+  </div>
+
+</div>
+</body>
+</html>
